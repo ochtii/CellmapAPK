@@ -1,7 +1,7 @@
 {
-  "version": "1.1.3",
-  "sha256": "0eb833496a25581d47c2fd92387f0afcad8e8e1f340ea16968660d9d4f475d52",
-  "commit": "28d54dda086afa81e91d8828543d375acbe270b8",
-  "notes": "Nach einem Update meldet sich CellDiff mit einer Benachrichtigung, ein Tipp öffnet die App wieder. Lässt sich direkt über 1.0.42 und neuer installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
+  "version": "1.1.4",
+  "sha256": "78e11419c4c625c96bba0f54383704671a5afa0b027aa4d55a39c35b6bf10f5f",
+  "commit": "b2d2cdfa0fd0a8212d5dc17b30e3616260057bc6",
+  "notes": "CellDiff kann nach einem Update von selbst wieder starten. Dafür einmalig unter Einstellungen → Berechtigungen „Über anderen Apps einblenden“ erlauben. Wirkt ab dem nächsten Update. Lässt sich direkt über 1.0.42 und neuer installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
   "remove": []
 }
