@@ -1,0 +1,54 @@
+# Veröffentlicht die in release.json beschriebene APK, sobald die Änderung auf main landet.
+# Die APK liegt nur in einem Zwischencommit des Pull Requests, nicht im Stand von main.
+# Signiert wird außerhalb. Hier liegen weder Schlüssel noch Passwörter.
+name: Publish CellDiff APK
+on:
+  pull_request:
+    paths: [release.json, .github/workflows/release.yml]
+  push:
+    branches: [main]
+    paths: [release.json]
+permissions:
+  contents: read
+concurrency: release
+jobs:
+  verify:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify APK
+        run: ./assemble.sh
+  publish:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify APK
+        run: ./assemble.sh
+      - name: Create release
+        run: |
+          set -euo pipefail
+          version=$(jq -er .version release.json)
+          if ! gh release view "v$version" >/dev/null 2>&1; then
+            gh release create "v$version" "CellDiff-$version.apk" --target "$GITHUB_SHA" \
+              --title "CellDiff $version" --notes "$(jq -er .notes release.json)" --latest
+          fi
+      - name: Check public download, then remove retired releases
+        run: |
+          set -euo pipefail
+          version=$(jq -er .version release.json)
+          curl -fsSL --retry 5 --retry-all-errors -o public.apk \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/v$version/CellDiff-$version.apk"
+          echo "$(jq -er .sha256 release.json)  public.apk" | sha256sum --check
+          for tag in $(jq -r --arg keep "v$version" '.remove // [] | .[] | select(. != $keep)' release.json); do
+            if gh release view "$tag" >/dev/null 2>&1; then
+              gh release delete "$tag" --cleanup-tag --yes
+            fi
+          done
