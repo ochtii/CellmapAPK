@@ -1,0 +1,9 @@
+{
+  "version": "1.0.42",
+  "sha256": "45784f596f15ce06bbf3d2ce83d5a65892153402336a839a1d0daaa64e535b19",
+  "commit": "3053c45e1261423129b3b7b512e1a91360728e85",
+  "notes": "Signierte Release-APK für CellDiff. Neuer Signaturschlüssel: Wer 1.0.41 installiert hat, muss die App vorher deinstallieren. Dabei gehen die auf dem Gerät gespeicherten Daten verloren.",
+  "remove": [
+    "v1.0.41"
+  ]
+}
