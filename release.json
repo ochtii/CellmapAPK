@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "sha256": "58463f3780d09c78e612bb2698f6542c02d4bfac34eb2ec99dd02cf62c9bd569",
-  "commit": "f5f3eb941c2d5df0bf867d842bcc5a78a4565a13",
-  "notes": "Aufgeräumter Kartenbildschirm: eine beschriftete Leiste oben, eine Infokarte mit Signalbalken und eingebauter Legende unten. Die Legende zeigt jetzt alle fünf Empfangsfarben. Lässt sich direkt über 1.0.42 und 1.1.0 installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
+  "version": "1.1.2",
+  "sha256": "7d99d68ca877f3ccff50e92c734f86aa6decbe21bd2b5ffe0bb83f664dc3d62e",
+  "commit": "393eb7fab62230d83e1d87d81369c2659381210f",
+  "notes": "Die Infokarte lässt sich jetzt am Griff rauf- und runterziehen, die Legende erscheint beim Hochziehen. Die kleinen Pfeile sind weg. Lässt sich direkt über 1.0.42 und neuer installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
   "remove": []
 }
