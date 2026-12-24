@@ -1,7 +1,7 @@
 {
-  "version": "1.1.0",
-  "sha256": "35e2b619d4ffd37f98ab537fff0f7499bf35e44f55120376022be91657cf538d",
-  "commit": "6694b15a31aa04332d4acd73b0a28e6908289c52",
-  "notes": "Neu: Speedtest pro Ort (Download und Ping, nur auf Knopfdruck), Funklöcher und Anbietervergleich als Kartenebenen, Datenzähler unter Einstellungen mit wählbarem Reset-Tag. Lässt sich direkt über 1.0.42 installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
+  "version": "1.1.1",
+  "sha256": "58463f3780d09c78e612bb2698f6542c02d4bfac34eb2ec99dd02cf62c9bd569",
+  "commit": "f5f3eb941c2d5df0bf867d842bcc5a78a4565a13",
+  "notes": "Aufgeräumter Kartenbildschirm: eine beschriftete Leiste oben, eine Infokarte mit Signalbalken und eingebauter Legende unten. Die Legende zeigt jetzt alle fünf Empfangsfarben. Lässt sich direkt über 1.0.42 und 1.1.0 installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
   "remove": []
 }
