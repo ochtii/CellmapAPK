@@ -1,0 +1,27 @@
+name: Publish CellDiff APK
+on:
+  push:
+    branches: [main]
+    paths: [release.json]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Assemble and verify signed APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/contents/release.json?ref=$GITHUB_SHA" --jq .content | base64 --decode > release.json
+          version=$(jq -er '.version | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+$"))' release.json)
+          checksum=$(jq -er '.sha256 | select(test("^[a-f0-9]{64}$"))' release.json)
+          file="CellDiff-$version.apk"
+          jq -er '.blobs[] | select(test("^[a-f0-9]{40}$"))' release.json > blobs.txt
+          while IFS= read -r blob; do
+            gh api "repos/$GITHUB_REPOSITORY/git/blobs/$blob" --jq .content | base64 --decode
+          done < blobs.txt > "$file"
+          printf '%s  %s\n' "$checksum" "$file" | sha256sum --check
+          gh release create "v$version" "$file" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "CellDiff $version" --notes "Signierte Android-APK für CellDiff." --latest
