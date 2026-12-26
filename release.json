@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "sha256": "a89628111d4d139d5d7a6adb9925fab44f2e9d779573601fd906a2e19f596c3c",
-  "commit": "075b8f20e443c348f98d854e137d53f94f53dab4",
-  "notes": "Neu: AR-Modus. Der Knopf rechts unten auf der Karte zeigt Sender, Messwerte und Orte im Kamerabild, mit einstellbarer Sichtweite. Bei jedem Sender führt „Mit Kamera und Kompass finden“ hin; flach gehalten wird das Handy zum Radar. Dafür wird die Kamera abgefragt. Ohne ARCore oder Kamera funktioniert die Kompassansicht. Die Berechtigung „Über anderen Apps einblenden“ ist wieder entfernt. Lässt sich direkt über 1.0.42 und neuer installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
+  "version": "1.2.1",
+  "sha256": "2cff1ec29a3f80190512724ce51397cacd7f4454d04793e1462ad97e6c75b89e",
+  "commit": "8691b9fa3f6921de2c00a6269289664f6bf45f76",
+  "notes": "Ohne GPS (zum Beispiel im Akkuschutz) zeigt die Karte die grobe Mobilfunk-Position nur noch als orangen Bereich, ohne Punkt in der Mitte. Lässt sich direkt über 1.0.42 und neuer installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
   "remove": []
 }
