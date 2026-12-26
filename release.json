@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "sha256": "bfece75955656090698b65b156028222077d31b27944460b1ab68e7473c5b967",
-  "commit": "2ac56bc7153306ab80ada152b4dd1125a64ac1c2",
-  "notes": "Die Mastschätzung ist ehrlicher: Wo zu wenig rundherum gemessen wurde, steht „Standort unklar“ mit einem Umkreis statt eines Punkts. Nach dem Update gilt das für alle bisherigen Masten, bis neu gemessen ist; gespeicherte Messwerte bleiben erhalten. Passende Senderkataster-Standorte werden als Kandidaten angezeigt. Beim Gehen bleibt das GPS an, das braucht etwas mehr Akku. Lässt sich direkt über 1.0.42 und neuer installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
+  "version": "1.3.1",
+  "sha256": "fbf22de9149dc5baa878af0034d5f77dc2af9a1e68cd622d9df56740b1e1a8b9",
+  "commit": "ac303af122ef7634be88fa4ff08f700e1bc31cb6",
+  "notes": "Masten und andere Objekte auf der Karte lassen sich leichter antippen: Ein Tipp in der Nähe öffnet den nächstgelegenen Punkt statt der Netzabdeckung darunter. Lässt sich direkt über 1.0.42 und neuer installieren.",
   "remove": []
 }
