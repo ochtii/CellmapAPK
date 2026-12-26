@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "sha256": "3a4b39c07c4ea4b6fe3888baf2e4061a8c8abc436f71de1669e70c45cce4e527",
-  "commit": "cabd063e243fe8af2baca4e073ea6ad097ad860a",
-  "notes": "Ein Tipp auf den Standort-Knopf lässt die Karte deiner Position folgen, bis du sie verschiebst. Beim Messen ist die untere Infokarte ausgeblendet, und der Standort-Knopf sitzt über der Messkarte. Die grobe Mobilfunk-Position wird nur noch als Bereich gezeigt, ohne Punkt. Lässt sich direkt über 1.0.42 und neuer installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
+  "version": "1.3.0",
+  "sha256": "bfece75955656090698b65b156028222077d31b27944460b1ab68e7473c5b967",
+  "commit": "2ac56bc7153306ab80ada152b4dd1125a64ac1c2",
+  "notes": "Die Mastschätzung ist ehrlicher: Wo zu wenig rundherum gemessen wurde, steht „Standort unklar“ mit einem Umkreis statt eines Punkts. Nach dem Update gilt das für alle bisherigen Masten, bis neu gemessen ist; gespeicherte Messwerte bleiben erhalten. Passende Senderkataster-Standorte werden als Kandidaten angezeigt. Beim Gehen bleibt das GPS an, das braucht etwas mehr Akku. Lässt sich direkt über 1.0.42 und neuer installieren. Wer 1.0.41 oder älter hat, muss vorher deinstallieren; dabei gehen die Daten auf dem Gerät verloren.",
   "remove": []
 }
